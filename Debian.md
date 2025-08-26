@@ -26,4 +26,4 @@ Jos asennuksen vaiheista on otettu kuvaruutukaappaukset, ne löytyvät uudelleen
 * DNS-palvelin: 192.168.196.2 (VMWare NAT-verkon DNS)
 *IPv6 poistettu käytöstä
 
-:💡 : Oikea tietokone eli VMWare Host käyttää IP-osoitetta 192.168.196.1 liikennöidessään NAT-verkkoon.
+:bulb: Oikea tietokone eli VMWare Host käyttää IP-osoitetta 192.168.196.1 liikennöidessään NAT-verkkoon.
