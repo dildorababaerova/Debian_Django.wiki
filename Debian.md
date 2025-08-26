@@ -20,9 +20,10 @@ Käyttöjärjestelmän asennuksessa käytettiin seuraavia asetuksia:
 * Käynnistyslohko: GRUB laitteelle /dev/sda
 Jos asennuksen vaiheista on otettu kuvaruutukaappaukset, ne löytyvät uudelleenkäynnistyksen jälkeen hakemistosta /var/log/installer/
 
-Kiinteät IP-asetukset
-IP-osoite: 192.168.196.100/24
-Reititin: 192.168.196.2 (VMWare NAT-verkon reititin)
-DNS-palvelin: 192.168.196.2 (VMWare NAT-verkon DNS)
-IPv6 poistettu käytöstä
-💡 Oikea tietokone eli VMWare Host käyttää IP-osoitetta 192.168.196.1 liikennöidessään NAT-verkkoon.
+## Kiinteät IP-asetukset
+* IP-osoite: 192.168.196.100/24
+* Reititin: 192.168.196.2 (VMWare NAT-verkon reititin)
+* DNS-palvelin: 192.168.196.2 (VMWare NAT-verkon DNS)
+*IPv6 poistettu käytöstä
+
+:💡 : Oikea tietokone eli VMWare Host käyttää IP-osoitetta 192.168.196.1 liikennöidessään NAT-verkkoon.
