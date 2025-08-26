@@ -4,20 +4,20 @@ Koneeseen asennettiin Debian 13.0.0 Linux Debian.org:n viralliselta lataussivult
 image
 Käyttöjärjestelmän asennuksessa käytettiin seuraavia asetuksia:
 
-Maa-asetus: Suomi
-Näppäimitöasettlelu: suomalainen
-Sijainti: Suomi
-Konenimi: debian
-Verkon nimi: django.intra
-Root-tunnus (pääkäyttäjä): root
-Root-tunnuksen salasana: Q2werty7
-Ensimmäinen käyttäjä: Mika Vainio
-Ensimmäisen käyttäjän tunnus: mikav
-Ensimmäisen käyttäjän salasana Q2werty7
-Levyosoiointi: Koko levy ja luodaan LVM-asetukset, levyä ei salata -> sda tiedostojärjestelmä ext4
-Asennuspakettien hakupalvelin: www.nic.funet.fi
-Lisäpalvelut: SSH-palvelin
-Käynnistyslohko: GRUB laitteelle /dev/sda
+*Maa-asetus: Suomi
+*Näppäimitöasettlelu: suomalainen
+*Sijainti: Suomi
+*Konenimi: debian
+*Verkon nimi: django.intra
+*Root-tunnus (pääkäyttäjä): root
+*Root-tunnuksen salasana: Q2werty7
+*Ensimmäinen käyttäjä: Mika Vainio
+*Ensimmäisen käyttäjän tunnus: mikav
+*Ensimmäisen käyttäjän salasana Q2werty7
+*Levyosoiointi: Koko levy ja luodaan LVM-asetukset, levyä ei salata -> sda tiedostojärjestelmä ext4
+*Asennuspakettien hakupalvelin: www.nic.funet.fi
+*Lisäpalvelut: SSH-palvelin
+*Käynnistyslohko: GRUB laitteelle /dev/sda
 Jos asennuksen vaiheista on otettu kuvaruutukaappaukset, ne löytyvät uudelleenkäynnistyksen jälkeen hakemistosta /var/log/installer/
 
 Kiinteät IP-asetukset
